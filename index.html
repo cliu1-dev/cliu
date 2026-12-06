@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>colin liu</title>
+<style>
+/* VOICE: plain, personal, lowercase, like a text file with links
+   IDEA: an old-school personal homepage, nothing but words and blue links
+   PICTURE: none on purpose; the writing is the page
+   COLOUR and TYPE: white and black, classic link blue, Times
+   LAYOUT: one narrow column, bio up top, then companies, projects, proof */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#111);--ink:light-dark(#000,#e8e8e8);--muted:light-dark(#333,#bbb);--link:light-dark(#0000ee,#8ab4f8);--visited:light-dark(#551a8b,#c58af9)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.65 "Times New Roman",Times,serif;overflow-x:clip}
+main{max-width:640px;margin:0 auto;padding:clamp(48px,9vw,110px) 20px 90px}
+a{color:var(--link);text-underline-offset:2px}a:visited{color:var(--visited)}
+a:focus-visible{outline:2px solid var(--link);outline-offset:2px}
+h1{font-size:clamp(32px,6vw,42px);line-height:1.05;margin:0 0 34px;font-weight:700}
+h2{font-size:18px;margin:56px 0 4px;font-weight:700}
+h3{font-size:18px;margin:34px 0 14px;font-weight:700;text-decoration:underline;text-underline-offset:5px}
+p{margin:0 0 22px}
+.small{font-size:16px}
+.item{margin:0 0 22px;font-size:16.5px}
+.item b{font-size:18px}
+.item div{margin:2px 0}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<main>
+
+<h1>colin liu</h1>
+
+<p>i am a student in boston, obsessed with early-stage growth and go-to-market. i like being part of a close team and scaling fast. in the past i did growth at <a href="https://www.dimenso.ai">dimenso ai</a> and gtm at <a href="https://rindler.ai">rindler (yc s26)</a>. i founded <a href="https://nyemedia.org">nye media</a>, a nonprofit that gets students internships, opportunities, and hackathons. so far i've built lead engines for yc and vc-backed startups and ghostwritten posts that pulled ~20k impressions. right now i am building <a href="#early-admission">early admission</a>, a newsletter covering the smartest founders under 20. on the side: <a href="#">content on tiktok + instagram</a>.</p>
+
+<!-- swap each href="#" below for your real links -->
+<p class="small">find me elsewhere: <a href="#">x</a> | <a href="#">instagram</a> | <a href="#">tiktok</a> | <a href="#">linkedin</a></p>
+
+<p class="small">reach out: <a href="#">email</a></p>
+
+<h2>a few things i've done</h2>
+
+<h3>experience</h3>
+
+<div class="item" id="dimenso">
+  <b>dimenso ai</b> · growth
+  <div>physical ai company rebuilding smart glasses for lab research. press and podcast outreach, founder-story video content.</div>
+  <div>[ <a href="https://www.dimenso.ai">dimenso</a> ]</div>
+</div>
+
+<div class="item" id="rindler">
+  <b>rindler</b> · gtm, yc s26
+  <div>go-to-market for an early-stage yc company. built outbound lead engines.</div>
+  <div>[ <a href="https://rindler.ai">rindler</a> ]</div>
+</div>
+
+<div class="item" id="nye">
+  <b>nye media</b> · founder
+  <div>nonprofit connecting students with internships, opportunities, and hackathons.</div>
+  <div>[ <a href="https://nyemedia.org">nye media</a> ] [ <a href="#">case study: outbound campaign</a> ]</div>
+</div>
+
+<h3>projects</h3>
+
+<div class="item" id="baseline">
+  <b>baseline</b> · founder
+  <div>ai personal trainer for high school track athletes. coaches assign workouts, athletes track lifts and see their progression.</div>
+  <div>[ <a href="#">case study</a> ]</div>
+</div>
+
+<div class="item" id="townie">
+  <b>townie</b> · founder
+  <div>social media marketplace where small businesses hire student creators.</div>
+  <div>[ <a href="#">case study</a> ]</div>
+</div>
+
+<div class="item" id="early-admission">
+  <b>early admission</b> · writer
+  <div>covering the smartest young founders, all under 20.</div>
+  <div>[ <a href="#">read</a> ]</div>
+</div>
+
+<div class="item">
+  <b>personal brand</b> · tiktok + instagram
+  <div>documenting startups, tech, and the student side of building.</div>
+  <div>[ <a href="#">tiktok</a> ] [ <a href="#">instagram</a> ] [ <a href="#">case study</a> ]</div>
+</div>
+
+<h3>toolkit</h3>
+
+<div class="item">
+  <div><b>gtm</b> · clay, apollo, google sheets</div>
+  <div><b>content</b> · short and long form video</div>
+  <div><b>build</b> · claude code, supabase, vercel</div>
+</div>
+
+</main>
+</body>
+</html>
